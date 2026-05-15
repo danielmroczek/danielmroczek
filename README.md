@@ -7,5 +7,3 @@ This GitHub profile showcases my hobby projects, small tools, and utilities that
 When I'm not coding, you'll find me:
 - Playing bass guitar
 - Creating videos and capturing moments
-
-⭐️ From [danielmroczek](https://github.com/danielmroczek)
